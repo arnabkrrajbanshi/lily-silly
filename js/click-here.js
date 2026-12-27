@@ -758,3 +758,10 @@ stage.addEventListener('pointerdown', (e) => {
   if (e.target.closest('button, a, .top-bar')) return;
   scene.spawnBurst(e.clientX, e.clientY, 22, true);
 });
+
+window.addEventListener('keydown', (e) => {
+  if (e.key === 'r' || e.key === 'R' || e.key === ' ') {
+    e.preventDefault();
+    scene.replay();
+  }
+});
