@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fdf0f2" />
+  <title>I LOVE YOU BABE — Fleur de Lily Surprise</title>
+  <meta
+    name="description"
+    content="A special romantic heart &amp; bow animation revealing I LOVE YOU BABE with sparkling effects."
+  />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/click-here.css" />
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Minimal top bar matching the main site -->
+  <header class="top-bar">
+    <a class="back-link" href="./index.html" id="back-to-bouquets">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M12.5 4.5L7 10L12.5 15.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      <span>Back to Bouquets</span>
+    </a>
+
+    <div class="top-actions">
+      <button type="button" class="pill-btn is-on" id="btn-sparkle-toggle" aria-pressed="true">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M10 2.5L11.6 7.4L16.5 9L11.6 10.6L10 15.5L8.4 10.6L3.5 9L8.4 7.4L10 2.5Z" fill="currentColor" fill-opacity="0.24" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+        </svg>
+        <span>Sparkle On</span>
+      </button>
+      <button type="button" class="pill-btn pill-primary" id="btn-replay">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M15.8 10A5.8 5.8 0 1 1 14 5.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M14.2 3.1V6.1H11.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Replay</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Full-screen smooth canvas scene -->
+  <main class="scene-stage" id="scene-stage">
+    <canvas
+      id="heart-canvas"
+      class="heart-canvas"
+      role="img"
+      aria-label="Animated red heart struck from different sides by heart-shaped bows until it breaks open revealing I LOVE YOU BABE"
+    ></canvas>
+
+    <!-- Accessible love reveal message synchronized with the heart breaking -->
+    <div class="reveal-overlay" id="reveal-overlay" aria-live="polite">
+      <p class="reveal-kicker" id="reveal-kicker">Forever &amp; Always</p>
+      <h1 class="reveal-headline" id="reveal-headline">I LOVE YOU BABE</h1>
+      <p class="reveal-sub" id="reveal-sub">Every arrow led straight back to you.</p>
+      <div class="reveal-actions">
+        <button type="button" class="pill-btn pill-primary" id="btn-replay-inline">
+          Watch Again
+        </button>
+        <a class="pill-btn" href="./index.html#stargazer-blush">
+          See Stargazer Lilies
+        </a>
+      </div>
+    </div>
+
+    <p class="tap-hint" id="tap-hint" aria-hidden="true">Tap anywhere for extra sparkles</p>
+  </main>
+
+  <script type="module" src="./js/click-here.js"></script>
+</body>
+</html>
